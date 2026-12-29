@@ -37,7 +37,6 @@ full.save(OUT / "linen-thread.webp", "WEBP", quality=72, method=6)
 strip = im.crop((0, 380, w, 380 + int(w * 630 / 1200)))
 strip = strip.resize((1200, 630), Image.LANCZOS)
 strip.save(OUT / "linen-wide.webp", "WEBP", quality=70, method=6)
-strip.save(ROOT / "src" / "og" / "linen-wide.jpg", "JPEG", quality=82) if (ROOT / "src" / "og").exists() else None
 
 for p in sorted(OUT.glob("*.webp")):
     print(p.name, Image.open(p).size, f"{p.stat().st_size//1024} KB")
