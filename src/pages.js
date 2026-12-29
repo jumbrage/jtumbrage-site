@@ -24,8 +24,7 @@ module.exports = (H) => {
 
   const fromNovel = `
     <figure class="excerpt">
-      <blockquote><p>You don&rsquo;t decide to open the app. Your thumb does it.</p></blockquote>
-      <figcaption>From the novel</figcaption>
+      <blockquote><p>To Maria, he is not a miracle or a fraud. He is her son.</p></blockquote>
     </figure>`;
 
   const nlBand = (prefix) => `
