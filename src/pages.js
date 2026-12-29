@@ -14,7 +14,7 @@ module.exports = (H) => {
     <p class="jacket__beat">They name him Emmanuel.</p>
     <p>Across the globe, twelve strangers — a fisherman, a preacher, a nurse, an atheist neuroscientist — survive things that should have killed them, each in the moment the child reaches a new milestone. The world takes notice. Then the world takes sides. Is he the return of Christ, or a clone, a coincidence, a delusion the internet has agreed to believe? Believers gather. Skeptics arm themselves with data. A tech founder embeds among the faithful, certain that not-knowing is a problem to be solved.</p>
     <p>Only his mother refuses the question. To Maria, he is not a miracle or a fraud. He is her son.</p>
-    <p class="jacket__close"><cite>The Second Cloth</cite> never tells you what to believe. It asks whether you can bear not to know.</p>`;
+    <p class="jacket__close">Everyone has an answer. Only one of them can be right.</p>`;
 
   const shortDesc =
     "Scientists reconstruct a child from the blood on the Shroud of Turin — and the world tears itself apart deciding whether he is God, a fraud, or a coincidence it can't stop sharing. As believers, skeptics, governments, and a billionaire converge on one small boy, only his mother refuses to ask what he is. A novel about faith, proof, and the cost of certainty.";
@@ -179,8 +179,8 @@ module.exports = (H) => {
   <section class="section section--tint" id="book-clubs" aria-labelledby="clubs-h">
     <div class="wrap narrow">
       <p class="eyebrow">For book clubs</p>
-      <h2 id="clubs-h" class="section-title">A novel that never picks a side</h2>
-      <p>The book doesn&rsquo;t tell you what Emmanuel is, which is the point. It&rsquo;s built to split a room. Two questions to start with:</p>
+      <h2 id="clubs-h" class="section-title">What is Emmanuel?</h2>
+      <p>Scientists, believers, a billionaire and his mother all think they know. Decide where you stand before you turn the last page. Two questions to start with:</p>
       <ol class="questions">
         <li>Would you raise him?</li>
         <li>If his DNA matched the Shroud, would that prove anything?</li>
@@ -323,7 +323,7 @@ module.exports = (H) => {
   <section class="section section--flush">
     <div class="wrap narrow prose">
       <h2 class="h3">The pitch</h2>
-      <p class="lede"><cite>The Second Cloth</cite> is a literary, book-club novel with a speculative premise and a thriller&rsquo;s momentum: ${esc(logline.charAt(0).toLowerCase() + logline.slice(1))} It is a story about faith, proof, misinformation and motherhood that never tells readers what to believe. Publishing ${esc(B.launchDateDisplay)}.</p>
+      <p class="lede"><cite>The Second Cloth</cite> is a literary, book-club novel with a speculative premise and a thriller&rsquo;s momentum: ${esc(logline.charAt(0).toLowerCase() + logline.slice(1))} It is a story about faith, proof, misinformation and motherhood that asks what it would take to believe. Publishing ${esc(B.launchDateDisplay)}.</p>
 
       <h2 class="h3">Tagline</h2>
       <p><em>${esc(B.hook)}</em></p>
