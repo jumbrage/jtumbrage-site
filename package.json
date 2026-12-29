@@ -1,0 +1,12 @@
+{
+  "name": "jtumbrage-site",
+  "private": true,
+  "description": "Author website for J. T. Umbrage — The Second Cloth. Zero-dependency static build.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "serve": "node scripts/build.js && python3 -m http.server 8080 -d dist",
+    "validate": "npx --yes html-validate@9 \"dist/**/*.html\"",
+    "screens": "python3 scripts/screens.py",
+    "og": "bash scripts/make_og.sh"
+  }
+}
