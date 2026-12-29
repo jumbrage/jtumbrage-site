@@ -180,7 +180,7 @@ module.exports = (H) => {
     <div class="wrap narrow">
       <p class="eyebrow">For book clubs</p>
       <h2 id="clubs-h" class="section-title">A novel that never picks a side</h2>
-      <p>The book doesn&rsquo;t tell you what Emmanuel is, which is the point. Groups tend to split — and stay split. Two questions to start with:</p>
+      <p>The book doesn&rsquo;t tell you what Emmanuel is, which is the point. It&rsquo;s built to split a room. Two questions to start with:</p>
       <ol class="questions">
         <li>Would you raise him?</li>
         <li>If his DNA matched the Shroud, would that prove anything?</li>
